@@ -334,7 +334,7 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-117a7eb9a2fe421c9de8bbd5798115fb"
-          targetConnections="id-e506a13ca8c64b1b81d0d61190d6ca8b"
+          targetConnections="id-e506a13ca8c64b1b81d0d61190d6ca8b id-ea446049ad0143faad8caa1506f056d1"
           font="1|Segoe UI|13.8|0|WINDOWS|1|-23|0|0|0|400|0|0|0|0|3|2|1|34|Segoe UI"
           lineColor="#0065a2"
           fillColor="#80ff80"
@@ -751,7 +751,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-327c9d985128449e99437d24d00a8e01"
-        targetConnections="id-e70f9d6e996a4e4d8dce5be1aafb855c"
+        targetConnections="id-e70f9d6e996a4e4d8dce5be1aafb855c id-6c09e75617654a13a73908bba97868b8"
         font="1|Segoe UI|13.8|0|WINDOWS|1|-23|0|0|0|400|0|0|0|0|3|2|1|34|Segoe UI"
         lineColor="#0065a2"
         fillColor="#ffffff"
@@ -2268,7 +2268,7 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-b55141d4073341219210b5d8bc48aefa"
-          targetConnections="id-d03f95bc8adf4551935e380133696624"
+          targetConnections="id-d03f95bc8adf4551935e380133696624 id-2473b55c2d0c4d74b0c3edfcd6bc5f47"
           font="1|Segoe UI|13.8|0|WINDOWS|1|-23|0|0|0|400|0|0|0|0|3|2|1|34|Segoe UI"
           lineColor="#0065a2"
           fillColor="#ff8000"
@@ -4039,10 +4039,10 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-0faaecd5d67d43d4987d8aa87c0f5a08"
-          targetConnections="id-cf63d4cc09ed4077ad7b0ae35bbd0424"
+          targetConnections="id-cf63d4cc09ed4077ad7b0ae35bbd0424 id-344ca8630bba4ead94fd891d7a8b4b5d"
           font="1|Segoe UI|13.8|0|WINDOWS|1|-23|0|0|0|400|0|0|0|0|3|2|1|34|Segoe UI"
           lineColor="#0065a2"
-          fillColor="#009b00"
+          fillColor="#80ff80"
           textPosition="1">
         <features
             name="deriveElementLineColor"
@@ -4279,10 +4279,10 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-62dcb73879a2448c8a00256a3db254e0"
-          targetConnections="id-645e4e1b68e1492aa797baa872b6af25"
+          targetConnections="id-645e4e1b68e1492aa797baa872b6af25 id-4c4ab6c7f8f34d80a460c3eaf93c749d"
           font="1|Segoe UI|13.8|0|WINDOWS|1|-23|0|0|0|400|0|0|0|0|3|2|1|34|Segoe UI"
           lineColor="#0065a2"
-          fillColor="#ff8000"
+          fillColor="#80ff80"
           textPosition="1">
         <features
             name="deriveElementLineColor"
@@ -7463,6 +7463,86 @@
     <archimateElement
         xsi:type="archimate:Grouping"
         href="Grouping_6d37a16c-046b-438c-86ce-a699c0a0bb20.xml#6d37a16c-046b-438c-86ce-a699c0a0bb20"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-2f73212d83b94287bb950c3ff8295058"
+      textAlignment="1"
+      fillColor="#ffff00"
+      content="Twee niveaus beheerfuncties (en rapportagefuncties, cf. Esis): bestuursniveau en schoolniveau (analoog aan jaarverslagconstructie). -> toevoegen aan Schoolleiding&#xD;&#xA;">
+    <sourceConnections
+        id="id-ea446049ad0143faad8caa1506f056d1"
+        source="id-2f73212d83b94287bb950c3ff8295058"
+        target="id-117a7eb9a2fe421c9de8bbd5798115fb"/>
+    <bounds
+        x="2292"
+        y="-216"
+        width="253"
+        height="85"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-878e439d317f4b9fa9fea405c4ee567b"
+      textAlignment="1"
+      fillColor="#ffff00"
+      content="Stond in oude FORA (ook) bij Bevoegd Gezag">
+    <sourceConnections
+        id="id-6c09e75617654a13a73908bba97868b8"
+        source="id-878e439d317f4b9fa9fea405c4ee567b"
+        target="id-327c9d985128449e99437d24d00a8e01"/>
+    <bounds
+        x="2280"
+        y="144"
+        width="253"
+        height="85"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-d0ee90a5078848ee9fa7e20b85d3a88f"
+      textAlignment="1"
+      fillColor="#ffff00"
+      content="In eerdere mapping was ook &quot;Tonen resultaatgegevens&quot; toegevoegd, maar dat lijkt nooit als formele applicatiefunctie in FORA te zijn opgenomen. In het mappingbestand is de definitie van die applicatiefunctie leeg gelaten.">
+    <sourceConnections
+        id="id-2473b55c2d0c4d74b0c3edfcd6bc5f47"
+        source="id-d0ee90a5078848ee9fa7e20b85d3a88f"
+        target="id-b55141d4073341219210b5d8bc48aefa"/>
+    <bounds
+        x="2280"
+        y="540"
+        width="253"
+        height="121"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-27baf857b74a4179a32416bf017ae0e5"
+      textAlignment="1"
+      fillColor="#ffff00"
+      content="Was &quot;Meldingsfunctie verzuimgegevens&quot;">
+    <sourceConnections
+        id="id-4c4ab6c7f8f34d80a460c3eaf93c749d"
+        source="id-27baf857b74a4179a32416bf017ae0e5"
+        target="id-62dcb73879a2448c8a00256a3db254e0"/>
+    <bounds
+        x="2268"
+        y="1128"
+        width="253"
+        height="61"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-4310cc17f46b45e4afa6ec7d86b02786"
+      textAlignment="1"
+      fillColor="#ffff00"
+      content="Naast &quot;Aanmelding&quot; en &quot;Inschrijving&quot; ook &quot;Uitschrijving&quot; (nieuw). NB. dat geldt wschl. voor alle LASsen (kernfunctionaliteit!)">
+    <sourceConnections
+        id="id-344ca8630bba4ead94fd891d7a8b4b5d"
+        source="id-4310cc17f46b45e4afa6ec7d86b02786"
+        target="id-0faaecd5d67d43d4987d8aa87c0f5a08"/>
+    <bounds
+        x="2256"
+        y="1224"
+        width="253"
+        height="61"/>
   </children>
   <properties
       key="Publiceren"
