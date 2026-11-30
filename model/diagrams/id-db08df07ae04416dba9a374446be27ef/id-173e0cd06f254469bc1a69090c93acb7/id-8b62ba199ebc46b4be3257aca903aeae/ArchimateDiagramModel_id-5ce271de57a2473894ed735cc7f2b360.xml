@@ -2332,6 +2332,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-bc451fa79b624e1a8706960a05db0b8f"
+        targetConnections="id-b717d8bc35f84562b3a1309845f21ce6"
         font="1|Segoe UI|13.8|0|WINDOWS|1|-23|0|0|0|400|0|0|0|0|3|2|1|34|Segoe UI"
         lineColor="#0065a2"
         fillColor="#ffffff"
@@ -5653,10 +5654,10 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-b86a9508365648f9819386b184d48499"
-          targetConnections="id-11aa3f5432254989bfb45d171ecbb843"
+          targetConnections="id-11aa3f5432254989bfb45d171ecbb843 id-c2b26370af174541bf9fa78d83b04042"
           font="1|Segoe UI|13.8|0|WINDOWS|1|-23|0|0|0|400|0|0|0|0|3|2|1|34|Segoe UI"
           lineColor="#0065a2"
-          fillColor="#ffffff"
+          fillColor="#80ff80"
           textPosition="1">
         <features
             name="deriveElementLineColor"
@@ -5733,10 +5734,10 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-91c71893e8af44a1bbed3ece4426e074"
-          targetConnections="id-4d145d1c205f4387a8e44ba42a80b0b6"
+          targetConnections="id-4d145d1c205f4387a8e44ba42a80b0b6 id-58ef84d2692d4fcd9be793cae1001055"
           font="1|Segoe UI|13.8|0|WINDOWS|1|-23|0|0|0|400|0|0|0|0|3|2|1|34|Segoe UI"
           lineColor="#0065a2"
-          fillColor="#ffffff"
+          fillColor="#80ff80"
           textPosition="1">
         <features
             name="deriveElementLineColor"
@@ -7463,6 +7464,54 @@
     <archimateElement
         xsi:type="archimate:Grouping"
         href="Grouping_6d37a16c-046b-438c-86ce-a699c0a0bb20.xml#6d37a16c-046b-438c-86ce-a699c0a0bb20"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-303392be3ad54db0bfa689217178f3bb"
+      textAlignment="1"
+      fillColor="#ffff80"
+      content="Was: Beheer gegevens personele inzet">
+    <sourceConnections
+        id="id-c2b26370af174541bf9fa78d83b04042"
+        source="id-303392be3ad54db0bfa689217178f3bb"
+        target="id-b86a9508365648f9819386b184d48499"/>
+    <bounds
+        x="2280"
+        y="1608"
+        width="185"
+        height="80"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-f3977ed5989249ffaca25d081f1b4dea"
+      textAlignment="1"
+      fillColor="#ffff80"
+      content="Was: Beheer werktijden en verlofgegevens (&quot;Functionaliteit voor het registreren en wijzigen van gegevens omtrent werktijden en verlof van werknemers.&quot;)">
+    <sourceConnections
+        id="id-58ef84d2692d4fcd9be793cae1001055"
+        source="id-f3977ed5989249ffaca25d081f1b4dea"
+        target="id-91c71893e8af44a1bbed3ece4426e074"/>
+    <bounds
+        x="2256"
+        y="1848"
+        width="185"
+        height="80"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-190f9ef02da2436d8201758ee026c2c7"
+      textAlignment="1"
+      fillColor="#ffff80"
+      content="In oude FORA had LMS ook een functie &quot;Beheren nieuwsitems&quot; die door Presentis wordt ingevuld. Die functie is verdwenen.">
+    <sourceConnections
+        id="id-b717d8bc35f84562b3a1309845f21ce6"
+        source="id-190f9ef02da2436d8201758ee026c2c7"
+        target="id-bc451fa79b624e1a8706960a05db0b8f"/>
+    <bounds
+        x="2280"
+        y="732"
+        width="185"
+        height="97"/>
   </children>
   <properties
       key="Publiceren"
