@@ -608,39 +608,12 @@
         id="id-f560c0fe497f4c1a99536e2907c15de8"
         source="id-af5ea3b3964a40ac83546127fc9241cd"
         target="id-ccbee3130b1f4af49f405003cd9adee4">
-      <bendpoints
-          startX="-36"
-          startY="-51"
-          endX="96"
-          endY="57"/>
-      <bendpoints
-          startX="-132"
-          startY="-51"
-          endY="57"/>
       <archimateRelationship
           xsi:type="archimate:RealizationRelationship"
           href="RealizationRelationship_id-791648480c224138a994eece085b6847.xml#id-791648480c224138a994eece085b6847"/>
     </sourceConnections>
-    <sourceConnections
-        xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-39efae5875a74d35874f1dc03813ae26"
-        source="id-af5ea3b3964a40ac83546127fc9241cd"
-        target="id-568871da6262409385278a15b3eb5e1e">
-      <bendpoints
-          startX="36"
-          startY="-51"
-          endX="-96"
-          endY="57"/>
-      <bendpoints
-          startX="132"
-          startY="-51"
-          endY="57"/>
-      <archimateRelationship
-          xsi:type="archimate:RealizationRelationship"
-          href="RealizationRelationship_id-303cbf275cb44aa98a01a78265a410a3.xml#id-303cbf275cb44aa98a01a78265a410a3"/>
-    </sourceConnections>
     <bounds
-        x="1620"
+        x="1488"
         y="336"
         width="120"
         height="55"/>
@@ -685,7 +658,7 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-568871da6262409385278a15b3eb5e1e"
-      targetConnections="id-39efae5875a74d35874f1dc03813ae26"
+      targetConnections="id-892c2f63dc80439eb76b1cc303e4336a"
       fillColor="#b5ffff"
       textPosition="1"
       type="1">
@@ -764,6 +737,27 @@
     <archimateElement
         xsi:type="archimate:ApplicationService"
         href="ApplicationService_id-b4e923e4b5ce4b7b85658021197afade.xml#id-b4e923e4b5ce4b7b85658021197afade"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-9b61821d752b412096857e74931501df">
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-892c2f63dc80439eb76b1cc303e4336a"
+        source="id-9b61821d752b412096857e74931501df"
+        target="id-568871da6262409385278a15b3eb5e1e">
+      <archimateRelationship
+          xsi:type="archimate:RealizationRelationship"
+          href="RealizationRelationship_id-9b16b852499d4b3c9e8f7c07f0ea6e6d.xml#id-9b16b852499d4b3c9e8f7c07f0ea6e6d"/>
+    </sourceConnections>
+    <bounds
+        x="1752"
+        y="336"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:ApplicationComponent"
+        href="ApplicationComponent_id-2f44a8995cc348d6aa9b7e774a3281fb.xml#id-2f44a8995cc348d6aa9b7e774a3281fb"/>
   </children>
   <properties
       key="Publiceren"
